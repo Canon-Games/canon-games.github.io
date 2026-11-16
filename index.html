@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Canon Games Asset Pipeline</title>
+<meta name="description" content="Asset Pipeline is the internal tool Canon Games uses to put its own models, images and sounds into Roblox and to keep every version in its own Google Drive.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <a class="studio" href="./">Canon Games</a>
+  <nav aria-label="Pages">
+    <a href="./" aria-current="page">Asset Pipeline</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+</header>
+<main>
+  <p class="kicker">Internal studio tool</p>
+  <h1>Asset Pipeline</h1>
+  <p class="lead">The tool Canon Games uses to put its own 3D models, images and sounds into Roblox, and to keep every version of each file in its own Google Drive.</p>
+
+  <h2>What it is</h2>
+  <p>Canon Games is an independent studio that makes games on Roblox. Asset Pipeline is a command-line tool that runs on a studio member's computer. For each asset it uploads the file to Roblox, stores that version in the member's Google Drive and adds a row to a Google Sheet, the Asset Index, so that any earlier version can be found and restored.</p>
+
+  <h2>Who uses it</h2>
+  <p>Only the studio. The tool is not offered to the public: there is nothing to download from this site and no account to create.</p>
+
+  <h2>What it asks of Google</h2>
+  <p>One permission, the narrowest one Google Drive offers: access to the files the tool creates itself, or that the person signed in picks for it (Google's <code>drive.file</code> scope). It cannot see the rest of the Drive, and it asks for no mail, contacts or calendar.</p>
+  <p>With that permission the tool:</p>
+  <ul>
+    <li>creates its folders and stores each version of an asset in them;</li>
+    <li>writes one row per version in the Asset Index sheet;</li>
+    <li>reads those files back to list versions or to restore one;</li>
+    <li>reads the name, e-mail address and storage figures of the signed-in account, to show which account is connected and to mark the rows that account adds.</li>
+  </ul>
+  <p>The full detail is in the <a href="privacy.html">privacy policy</a>. Use of the tool is covered by the <a href="terms.html">terms of service</a>.</p>
+</main>
+<footer>
+  <p>© 2026 Canon Games · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a> · <a href="https://github.com/Canon-Games/canon-games.github.io/issues">Contact</a></p>
+</footer>
+</body>
+</html>

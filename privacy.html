@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Privacy policy · Canon Games Asset Pipeline</title>
+<meta name="description" content="What the Canon Games Asset Pipeline tool reads in a Google account, what it does with it and where the data stays.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <a class="studio" href="./">Canon Games</a>
+  <nav aria-label="Pages">
+    <a href="./">Asset Pipeline</a>
+    <a href="privacy.html" aria-current="page">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+</header>
+<main>
+  <p class="kicker">Asset Pipeline</p>
+  <h1>Privacy policy</h1>
+  <p class="dated">Last updated: 16 November 2026</p>
+  <p class="lead">Asset Pipeline runs on the computer of the person who uses it. Canon Games operates no server for it and receives nothing from it.</p>
+
+  <h2>What the tool reads in your Google account</h2>
+  <p>When you sign in with Google, you give the tool one permission: access to the Drive files it creates itself, or that you pick for it (Google's <code>drive.file</code> scope). Through it the tool reads:</p>
+  <ul>
+    <li>the folders and files it created in your Drive, and the files you picked for it;</li>
+    <li>the Asset Index, the Google Sheet where it lists every version;</li>
+    <li>the name and e-mail address of your Google account, and how much Drive storage is used;</li>
+    <li>the owner's e-mail address of the files it works with, to tell whose files they are.</li>
+  </ul>
+  <p>It cannot read anything else in your Drive, and it has no access to your mail, contacts or calendar.</p>
+
+  <h2>What it does with it</h2>
+  <ul>
+    <li>It stores each version of an asset (a 3D model, an image or a sound) in your Drive and adds a row for it in the Asset Index.</li>
+    <li>It reads those files back when you ask for the list of versions or for an earlier one. A version you restore is uploaded again to the studio's Roblox account, at your request.</li>
+    <li>It writes your e-mail address in the “Added by” column of the rows you add to the Asset Index. Anyone you share that sheet with can see it there.</li>
+    <li>It shows you which Google account is connected.</li>
+  </ul>
+  <p>Nothing else: no advertising, no analytics, no profiling, no sale of data, and nobody at Canon Games reads your files through the tool.</p>
+
+  <h2>Where the data stays</h2>
+  <ul>
+    <li>Your files and the Asset Index stay in your own Google Drive, under your control.</li>
+    <li>The sign-in token, your account's e-mail address and the tool's settings stay in a folder of your own computer. The token is sent to Google only, to make the calls described above.</li>
+    <li>Canon Games receives and keeps none of it.</li>
+  </ul>
+
+  <h2>Who else receives data</h2>
+  <p>Two services, on your instruction only: Google (Drive and Sheets), to store and list your files, and Roblox, which receives the asset files you upload. Each applies its own privacy policy. The tool passes the information it gets from Google to no other app or service.</p>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>The tool uses the information it receives from Google APIs in line with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, its Limited Use requirements included.</p>
+
+  <h2>Removing access and deleting data</h2>
+  <ul>
+    <li>Remove the tool's access whenever you want, in your Google Account under the connections to third-party apps, or with the tool's own command <code>rap.py drive-auth --revoke</code>.</li>
+    <li>Delete the files and the Asset Index in your Drive as you would any other file.</li>
+    <li>Delete the tool's data folder on your computer to remove the token and the settings.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Asset Pipeline is a work tool for the studio. It is not meant for children and collects nothing from them.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new text and its date appear on this page.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="https://github.com/Canon-Games/canon-games.github.io/issues">open an issue on this site's repository</a>.</p>
+</main>
+<footer>
+  <p>© 2026 Canon Games · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a> · <a href="https://github.com/Canon-Games/canon-games.github.io/issues">Contact</a></p>
+</footer>
+</body>
+</html>

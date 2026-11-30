@@ -1,0 +1,6 @@
+# Fichiers que les agents ne lisent pas : sorties de construction et dépendances, s'il en vient un jour.
+_site/
+.jekyll-cache/
+.sass-cache/
+node_modules/
+*.log
